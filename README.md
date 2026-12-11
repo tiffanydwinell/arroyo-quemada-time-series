@@ -31,6 +31,7 @@ Northward velocity generally exhibited higher coherence with temperature than ea
 <img src="https://raw.githubusercontent.com/tiffanydwinell/arroyo-quemada-time-series/main/figures/vel_temp_coh_phase_full.svg" width="700">
 
 Current speed and water temperature no longer exhibited a statistically significant coherence when using 64-day segments. This was due to a higher significance threshold, although the peaks are largely similar to the 32-day segment version, highlighting the trade-off between frequency resolution and statistical uncertainty in spectral estimation.
+
 <img src="https://raw.githubusercontent.com/tiffanydwinell/arroyo-quemada-time-series/main/figures/speed_temp_sensitivity.svg" width="700">
 
 ## Limitations
